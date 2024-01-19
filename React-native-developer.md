@@ -16,9 +16,7 @@ You’ll join the team to build the app from scratch. You’ll have to pay a lot
 
 ## Who you are
 
-- a react native developer with a couple years experience creating react native apps.
-    - An iOS developer with a few years experience building app and experience creating SwiftUI apps
-    - An android developer with a few years experience creating android app and experience creating Jetpack Compose app
+- A react native developer with a couple years experience creating react native apps.
 - Creating beautiful user experience and paying attention to details is what you enjoy
 - You are experienced in creating butter smooth animations
 - You enjoy building and using a design system
