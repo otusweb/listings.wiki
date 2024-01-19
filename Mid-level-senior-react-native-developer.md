@@ -27,7 +27,6 @@ Bonus
 
 - You speak french
 - You have done native iOS or Android development
-- 
 
 ## Tools you’ll use
 
