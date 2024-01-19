@@ -4,7 +4,7 @@ We are working to build the best mobile customer experience for a social club (h
 
 An added challenge with this project, is the deadline. The day the club opens, the app must be available for our guests to use.
 
-This role is fully remote and needs central european time overlap (+- 2hours)
+This is a contract position, fully remote and needs central european time overlap (+- 2hours)
 
 ## The team
 
@@ -16,7 +16,7 @@ You’ll join the team to build the app from scratch. You’ll have to pay a lot
 
 ## Who you are
 
-- A react native developer with a couple years experience creating react native apps.
+- A react native developer with a few years experience creating react native apps.
 - Creating beautiful user experience and paying attention to details is what you enjoy
 - You are experienced in creating butter smooth animations
 - You enjoy building and using a design system
@@ -26,8 +26,10 @@ You’ll join the team to build the app from scratch. You’ll have to pay a lot
 Bonus
 
 - You speak french
+- You have done native iOS or Android development
+- 
 
-Tools you’ll use (react native):
+## Tools you’ll use
 
 - expo
 - storybook
